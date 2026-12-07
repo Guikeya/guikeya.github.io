@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yule Zhang</title>
+<meta name="claude:search" content="A one-page personal academic homepage for an economics student, set like the title page of a working paper. A round portrait, the name in small caps, an email address and links to a CV and a Zhihu column sit above an About paragraph styled as an abstract and a short list of research set like references. Garamond type on white with a dark red accent and a dark theme, ending with a tiny round picture of a duckling in a tortoise shell.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet and literate, the way a theorist's working paper looks before anyone has cited it
+   IDEA: the title page of a working paper: name, affiliation, abstract, references
+   PICTURE: a small round portrait above the name, a short rule under the links
+   COLOUR and TYPE: white and ink with one dark red for links; EB Garamond throughout, small caps for labels
+   LAYOUT: one centred column of about 600px; nothing else */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#141414,#ebebeb);--mute:light-dark(#5a5a5a,#a6a6a6);--a:light-dark(#8b1a1a,#ef9a9a);--soft:light-dark(#f1f0ee,#222120)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,"Palatino Linotype",Palatino,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--a);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:2px}
+.sc{font-variant:small-caps;letter-spacing:.03em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.page{max-width:640px;margin:0 auto;padding:clamp(48px,9vw,96px) 22px 72px}
+.tp{text-align:center}
+.ph{width:128px;aspect-ratio:1;border-radius:50%;margin:0 auto 24px;background:var(--soft);display:grid;place-items:center;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph span{font-size:34px;color:var(--mute)}
+h1{font-weight:500;font-size:clamp(36px,6vw,46px);line-height:1.1;margin:0 0 8px}
+h1 .cn{font-size:.55em;color:var(--mute);font-weight:400;font-variant:normal;letter-spacing:0;margin-left:.3em;white-space:nowrap}
+.af{color:var(--mute);margin:0}
+.em{margin:10px 0 0;font-style:italic;overflow-wrap:anywhere}
+.lk{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin:14px 0 0;font-size:19px}
+.lk a{padding:6px 2px}
+hr{width:110px;border:0;border-top:1px solid var(--ink);margin:40px auto}
+</style>
+<div class="page">
+  <header class="tp">
+    <div class="ph"><img src="photo.jpg" alt="Portrait of Yule Zhang" onerror="this.remove()"><span aria-hidden="true">YZ</span></div>
+    <h1 class="sc">Yule Zhang <span class="cn">张宇乐</span></h1>
+    <p class="af">M.A. Student, Yale University</p>
+    <p class="em">yule.zhang.yz2595@yale.edu</p>
+    <p class="lk sc"><a href="cv.pdf">Curriculum Vitae</a><a href="https://www.zhihu.com/people/34-20-78-19">Zhihu (知乎)</a></p>
+  </header>
+
+  <hr>
+
+<style>
+.ab{font-size:18px;text-align:justify;hyphens:auto}
+.ab h2,.rf h2{text-align:center;font-size:19px;font-weight:500;margin:0 0 8px}
+.ab p{margin:0 0 12px}
+.rf{margin-top:40px}
+.it{padding-left:1.6em;text-indent:-1.6em;margin:0 0 6px}
+.ds{margin:0 0 22px 1.6em;font-size:17px;color:var(--mute)}
+</style>
+  <section class="ab" aria-labelledby="h-about">
+    <h2 id="h-about" class="sc">About</h2>
+    <p>I am an M.A. student in <a href="https://economics.yale.edu/ide-ma-program">International and Development Economics</a> at <a href="https://www.yale.edu/">Yale University</a>. I work in microeconomic theory, mostly on information design, mechanism design and decision theory. Before Yale, I received my B.A. in Economics from <a href="https://www.nju.edu.cn/">Nanjing University</a>.</p>
+  </section>
+
+  <section class="rf" aria-labelledby="h-res">
+    <h2 id="h-res" class="sc">Research</h2>
+    <p class="it"><em>Platform Competition via Market Segmentation</em>. Draft, December 2026. Available upon request.</p>
+    <p class="ds">Horizontally differentiated platforms compete for consumers by committing to how each will segment its own consumers for a common seller.</p>
+    <p class="it"><em>Partial Moderate Utility</em>. Draft, December 2026.</p>
+    <p class="ds">A model of random choice in which comparability need not be transitive. A single axiom characterizes the model.</p>
+  </section>
+<style>
+.tail{text-align:center;margin-top:56px}
+.tail img{width:34px;height:34px;border-radius:50%;object-fit:cover;opacity:.9;transition:transform .3s ease}
+.tail img:hover{transform:rotate(-8deg) scale(1.08)}
+</style>
+  <footer class="tail"><img src="duck.jpg" alt="A duckling wearing a tortoise shell" title="龟壳鸭" onerror="this.remove()"></footer>
+</div>
+</body>
+</html>
